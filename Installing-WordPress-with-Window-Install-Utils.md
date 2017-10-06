@@ -68,3 +68,12 @@ On the Dashboard select the **Settings** icon and select **Permalinks** option. 
 Complete the **URL Rewrite** by coping the web.config file from the extracted **Window Install Utils** and paste into the IIS folder (from the above example _C:\inetpub\WP_Site01_ which is a combination of -baseDir and -siteName).
 
 Verify that the Permalinks are working correctly by going to the About (for example) page.
+
+## References
+* Project Nami [https://github.com/ProjectNami/projectnami/](https://github.com/ProjectNami/projectnami/)
+* Project Nami Windows Install Utilities [https://github.com/PHuhn/ProjectNami-Windows-Install-Utils/](https://github.com/PHuhn/ProjectNami-Windows-Install-Utils/)
+* Installing on Microsoft IIS [https://codex.wordpress.org/Installing_on_Microsoft_IIS](https://codex.wordpress.org/Installing_on_Microsoft_IIS)
+* Installing WordPress [https://codex.wordpress.org/Installing_WordPress](https://codex.wordpress.org/Installing_WordPress)
+* Translate .htaccess Content to IIS web.config [https://docs.microsoft.com/en-us/iis/application-frameworks/install-and-configure-php-applications-on-iis/translate-htaccess-content-to-iis-webconfig](https://docs.microsoft.com/en-us/iis/application-frameworks/install-and-configure-php-applications-on-iis/translate-htaccess-content-to-iis-webconfig)
+* Using Permalinks [https://codex.wordpress.org/Using_Permalinks](https://codex.wordpress.org/Using_Permalinks)
+* My WordPress/Project-Nami Talk Slide Deck (PDF) [https://sites.googlegroups.com/a/computersociety.org/default/clients/resources/WordPress-Nami-Configuring-V2-2Up.pdf](https://sites.googlegroups.com/a/computersociety.org/default/clients/resources/WordPress-Nami-Configuring-V2-2Up.pdf)
