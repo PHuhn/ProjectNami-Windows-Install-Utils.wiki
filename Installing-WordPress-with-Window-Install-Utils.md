@@ -10,6 +10,7 @@
 * Enable **CGI** (in **Appication Development Features** tree),
 * Enable **IP Security** (in **Security** tree).
 
+### Web Platform Installer
 Upgrade **Web Platform Installer** to latest version (minimum 5.0)
 
 Using **Web Platform Installer** search and install
