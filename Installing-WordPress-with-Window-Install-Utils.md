@@ -66,3 +66,5 @@ Launch the site with a browser (from the **website.ps1** example _http://localho
 On the Dashboard select the **Settings** icon and select **Permalinks** option.  Set an appropriate restful URL style (this requires **URL Rewrite**).
 
 Complete the **URL Rewrite** by coping the web.config file from the extracted **Window Install Utils** and paste into the IIS folder (from the above example _C:\inetpub\WP_Site01_ which is a combination of -baseDir and -siteName).
+
+Verify that the Permalinks are working correctly by going to the About (for example) page.
