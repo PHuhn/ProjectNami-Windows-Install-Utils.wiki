@@ -6,9 +6,9 @@
 * Click on **Programs and Features**,
 * Click **Turn Windows features on or off**,
 * Navigate to **World Wide Web Services**,
-* Enable IIS (not defined here),
-* Enable **CGI** (in **Appication Development Features** tree),
-* Enable **IP Security** (in **Security** tree).
+  * Enable IIS (not defined here),
+  * Enable **CGI** (in **Appication Development Features** tree),
+  * Enable **IP Security** (in **Security** tree).
 
 ### Web Platform Installer
 Upgrade **Web Platform Installer** to latest version (minimum 5.0)
@@ -34,11 +34,11 @@ Launch SQL Server Management Studio (SSMS) as an administrator.  One is going to
 Make sure the SA user account disabled, if you are changing this setting.
 
 ### Downloads
-Download this project and extract to a local files system folder.
-[https://github.com/PHuhn/ProjectNami-Windows-Install-Utils/](https://github.com/PHuhn/ProjectNami-Windows-Install-Utils/)
-
 Download Project-Nami.
 [https://github.com/ProjectNami/projectnami/](https://github.com/ProjectNami/projectnami/)
+
+Download this project and extract to a local files system folder.
+[https://github.com/PHuhn/ProjectNami-Windows-Install-Utils/](https://github.com/PHuhn/ProjectNami-Windows-Install-Utils/)
 
 ***
 
@@ -50,7 +50,7 @@ Launch PowerShell ISE as an administrator.  Navigate to this project's extracted
 
 > PS> .\Create-DB-User-Parms.ps1 -server ".\SQLExpress" -dbName "WP_DB_01" -userName "WP01" -userPwd "!WP-AcEgIkMoQsUwY01!" -siteUser "NT AUTHORITY\IUSR"
 
-### Paste application into IIS
+### Paste WordPress into IIS
 From the File Explorer, copy contents from Project-Nami download zip file and paste to IIS folder (from the above example _C:\inetpub\WP_Site01_ which is a combination of -baseDir and -siteName).
 
 ### wp-config.php
